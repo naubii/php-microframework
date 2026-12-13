@@ -1,6 +1,6 @@
 # php-microframework
 
-[![CI](https://github.com/neubauerlukas207-cell/php-microframework/actions/workflows/ci.yml/badge.svg)](https://github.com/neubauerlukas207-cell/php-microframework/actions/workflows/ci.yml)
+[![CI](https://github.com/naubii/php-microframework/actions/workflows/ci.yml/badge.svg)](https://github.com/naubii/php-microframework/actions/workflows/ci.yml)
 
 Mikroframework pro PHP 8.2+ napsaný od nuly a **bez jediné běhové závislosti** (Composer slouží jen k autoloadu a vývojovým nástrojům). Obsahuje **router s parametry, constrainty a skupinami**, neměnné **HTTP zprávy ve stylu PSR-7**, **middleware pipeline ve stylu PSR-15**, **DI kontejner s autowiringem přes reflection** a error handler, který každou chybu vrátí jako JSON. Ukázkou je REST API pro úkoly nad SQLite.
 
